@@ -152,6 +152,8 @@ button:hover {
     width: 70%;
      height: 70%;
     max-width: 200px;
+     max-height:200px;
+     image-resolution: inherit; /* ensure image scales properly on mobile */
   }
 
   .buttons {
