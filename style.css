@@ -1,0 +1,163 @@
+/* =========================
+   Full-page flex center
+   ========================= */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  background: linear-gradient(135deg, #97031c, #a47458, #e77da0, #ff9a9e);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================
+   Container styling
+   ========================= */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  text-align: center;
+  margin-left: 300px;
+  padding: 20px 100px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: fit-content;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Question heading
+   ========================= */
+h1 {
+  font-size: 5rem;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.molle-regular-italic {
+  font-family: "Molle", cursive;
+  font-weight: 200;
+  font-style: italic;
+}
+
+/* =========================
+   Result text
+   ========================= */
+.merriweather-valentine {
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+  padding: 10px 200px;
+  text-wrap-mode: wrap;
+}
+
+/* =========================
+   Buttons wrapper
+   ========================= */
+.buttons {
+  display: flex;
+  gap: 30px;              /* space between buttons */
+  margin-top: 20px;
+  flex-wrap: nowrap;      /* keep side by side */
+  justify-content: center;
+}
+
+/* =========================
+   Yes button
+   ========================= */
+#yesBtn {
+  background-color: #b2b2b2;
+  padding: 18px 35px;     /* larger padding */
+  font-size: 1.2em;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* =========================
+   No button
+   ========================= */
+#noBtn {
+  background-color: #b2b2b2;
+  padding: 14px 25px;     /* smaller padding */
+  font-size: 1em;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* =========================
+   Hover effect for both buttons
+   ========================= */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   Result container
+   ========================= */
+#result {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4em;
+  text-align: center;
+}
+
+/* =========================
+   Cat image styling
+   ========================= */
+#cat-image {
+  width: 60%;
+  max-width: 250px;
+  margin-top: 15px;
+  border-radius: 15px;
+}
+
+/* =========================
+   Responsive adjustments
+   ========================= */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.9rem;
+    margin-bottom: 30px;
+  }
+
+  #yesBtn {
+    padding: 16px 28px;
+    font-size: 1.1em;
+  }
+
+  #noBtn {
+    padding: 12px 22px;
+    font-size: 1em;
+  }
+
+  #result {
+    font-size: 1.1em;
+  }
+
+  #cat-image {
+    width: 70%;
+    max-width: 200px;
+  }
+
+  .buttons {
+    gap: 20px; /* reduce spacing on small screens */
+  }
+
+  .container {
+    padding: 15px 40px; /* adjust container padding */
+  }
+}
